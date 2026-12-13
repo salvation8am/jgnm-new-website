@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Member Profile | JGNM</title>
+    <link rel="stylesheet" href="css/member-profile.css">
+</head>
+<body>
+
+    <main class="profile-container">
+        <h1>Manage Your Profile</h1>
+        <p>Update your personal and contact information.</p>
+
+        <form id="memberProfileForm">
+
+            <label for="firstName">First Name *</label>
+            <input type="text" id="firstName" required>
+
+            <label for="middleName">Middle Name</label>
+            <input type="text" id="middleName">
+
+            <label for="lastName">Last Name *</label>
+            <input type="text" id="lastName" required>
+
+            <label for="email">Registered Email</label>
+            <input type="email" id="email" readonly>
+
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" required>
+
+            <label for="alternativePhone">Alternative Phone</label>
+            <input type="tel" id="alternativePhone">
+
+            <label for="residentialAddress">Residential Address *</label>
+            <textarea id="residentialAddress" required></textarea>
+
+            <label for="occupation">Occupation</label>
+            <input type="text" id="occupation">
+
+            <label for="qualification">Qualification</label>
+            <input type="text" id="qualification">
+
+            <label for="courseOfStudy">Course of Study</label>
+            <input type="text" id="courseOfStudy">
+
+            <button type="submit" id="saveProfileButton">
+                Save Changes
+            </button>
+
+            <p id="message"></p>
+        </form>
+
+        <a href="member-dashboard.html" class="back-link">
+            Back to Dashboard
+        </a>
+    </main>
+
+    <script src="js/member-profile.js"></script>
+</body>
+</html>

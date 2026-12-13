@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Details | JGNM Super Admin</title>
+    <link rel="stylesheet" href="css/admin-group-details.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>JGNM Super Admin</h1>
+        <a href="admin-groups.html">Back to Groups</a>
+    </header>
+
+    <main class="container">
+        <h2>Registered Group Details</h2>
+        <p id="message">Loading group details...</p>
+
+        <section class="details-card">
+            <h3>Group Information</h3>
+            <p><strong>Group ID:</strong> <span id="groupId">-</span></p>
+            <p><strong>Group Name:</strong> <span id="groupName">-</span></p>
+            <p><strong>Group Type:</strong> <span id="groupType">-</span></p>
+            <p><strong>Account Status:</strong> <span id="accountStatus">-</span></p>
+            <p><strong>Registered Members:</strong> <span id="existingMemberCount">-</span></p>
+
+            <h3>Coordinator Information</h3>
+            <p><strong>Name:</strong> <span id="coordinatorName">-</span></p>
+            <p><strong>Date of Birth:</strong> <span id="coordinatorDateOfBirth">-</span></p>
+            <p><strong>Phone:</strong> <span id="coordinatorPhone">-</span></p>
+            <p><strong>Email:</strong> <span id="coordinatorEmail">-</span></p>
+
+            <h3>Location Information</h3>
+            <p><strong>Address:</strong> <span id="contactAddress">-</span></p>
+            <p><strong>State:</strong> <span id="state">-</span></p>
+            <p><strong>LGA:</strong> <span id="lga">-</span></p>
+            <p><strong>Ward:</strong> <span id="ward">-</span></p>
+            <p><strong>Polling Unit:</strong> <span id="pollingUnit">-</span></p>
+
+            <h3>Registration Information</h3>
+            <p><strong>Registered On:</strong> <span id="createdAt">-</span></p>
+
+            <div class="logo-container">
+                <strong>Group Logo</strong>
+                <img id="groupLogo" src="" alt="Group Logo">
+            </div>
+        </section>
+    </main>
+
+    <script src="js/admin-group-details.js"></script>
+</body>
+</html>

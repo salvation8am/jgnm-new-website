@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage JGNM group profile information.">
+    <title>Group Profile | JGNM</title>
+
+    <link rel="stylesheet" href="css/group-profile.css">
+</head>
+<body>
+
+    <header class="profile-header">
+        <h1>JGNM Group Profile</h1>
+        <a href="group-dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="profile-container">
+
+        <h2>Update Group Information</h2>
+
+        <p class="profile-description">
+            Update your group's registered information below.
+            Your registered coordinator email address cannot be changed here.
+        </p>
+
+        <form id="groupProfileForm">
+
+            <label for="groupName">Group Name</label>
+            <input type="text" id="groupName" required>
+
+            <label for="groupType">Group Type</label>
+            <input type="text" id="groupType" required>
+
+            <label for="coordinatorName">Coordinator Name</label>
+            <input type="text" id="coordinatorName" required>
+
+            <label for="coordinatorEmail">Registered Email Address</label>
+            <input type="email" id="coordinatorEmail" readonly>
+            <small>Email address cannot be changed.</small>
+
+            <label for="coordinatorPhone">Coordinator Phone</label>
+            <input type="tel" id="coordinatorPhone" required>
+
+            <label for="contactAddress">Contact Address</label>
+            <textarea id="contactAddress" rows="4" required></textarea>
+
+            <button type="submit" id="saveProfileButton">
+                Save Changes
+            </button>
+
+            <p id="profileMessage"></p>
+
+        </form>
+
+    </main>
+
+    <script src="js/group-profile.js"></script>
+
+</body>
+</html>

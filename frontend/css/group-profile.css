@@ -1,0 +1,126 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #333;
+}
+
+.profile-header {
+    background: #073b80;
+    color: white;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.profile-header h1 {
+    font-size: 24px;
+}
+
+.profile-header a {
+    color: white;
+    text-decoration: none;
+    background: #f28c28;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.profile-container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.profile-container h2 {
+    color: #073b80;
+    margin-bottom: 12px;
+}
+
+.profile-description {
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#groupProfileForm label {
+    display: block;
+    margin: 17px 0 8px;
+    font-weight: bold;
+}
+
+#groupProfileForm input,
+#groupProfileForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#groupProfileForm input:focus,
+#groupProfileForm textarea:focus {
+    outline: none;
+    border-color: #073b80;
+}
+
+#groupProfileForm input[readonly] {
+    background: #eee;
+    cursor: not-allowed;
+}
+
+#groupProfileForm small {
+    display: block;
+    margin-top: 6px;
+    color: #777;
+}
+
+#saveProfileButton {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background: #f28c28;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#saveProfileButton:hover {
+    background: #d97617;
+}
+
+#saveProfileButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#profileMessage {
+    margin-top: 15px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .profile-container {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+
+    .profile-header h1 {
+        font-size: 20px;
+    }
+}

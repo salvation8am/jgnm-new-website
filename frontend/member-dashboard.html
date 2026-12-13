@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="JGNM Member Dashboard">
+
+    <title>Member Dashboard | JGNM</title>
+
+    <link rel="stylesheet" href="css/member-dashboard.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <div class="dashboard-brand">
+            <h2>JGNM</h2>
+            <p>Member Dashboard</p>
+        </div>
+
+        <button id="logoutButton" type="button">
+            Logout
+        </button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h1>Welcome, <span id="memberName">Member</span></h1>
+            <p>Welcome to your JGNM membership dashboard.</p>
+        </section>
+
+        <section class="membership-section">
+            <h2>My Membership Information</h2>
+
+            <div class="member-information">
+               <img id="memberPhoto" src="assets/images/default-profile.png" alt="Member photograph">
+
+                <div>
+                    <p><strong>Full Name:</strong> <span id="fullName">Loading...</span></p>
+                    <p><strong>Membership ID:</strong> <span id="membershipId">Loading...</span></p>
+                    <p><strong>Email:</strong> <span id="memberEmail">Loading...</span></p>
+                    <p><strong>Account Status:</strong> <span id="accountStatus">Loading...</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="membership-card-section">
+            <h2>My Membership Card</h2>
+
+            <div id="membershipCard" class="membership-card">
+    <div class="card-header">
+        <img src="assets/images/jgnm-logo.jpeg" alt="JGNM Logo">
+        <div>
+            <h3>JAMA'A GA NAKU MOVEMENT</h3>
+            <p>NASARAWA STATE 2027 AND BEYOND</p>
+            <strong>MEMBERSHIP IDENTIFICATION CARD</strong>
+        </div>
+    </div>
+
+    <div class="card-body">
+        <img id="cardPhoto" src="assets/images/default-profile.png" alt="Member photograph">
+
+        <div class="card-details">
+            <p><strong>NAME:</strong> <span id="cardName">Loading...</span></p>
+            <p><strong>MEMBERSHIP ID:</strong> <span id="cardMembershipId">Loading...</span></p>
+            <p><strong>STATUS:</strong> <span id="cardStatus">Loading...</span></p>
+        </div>
+
+        <div id="memberQRCode"></div>
+    </div>
+
+    <div class="card-footer">
+        <p>UNITY • DEVELOPMENT • REPRESENTATION • COMMUNITY ENGAGEMENT</p>
+    </div>
+</div>
+
+            <div class="card-actions">
+                <button id="downloadCardButton" type="button">
+                    Download PDF
+                </button>
+
+                <button id="printCardButton" type="button">
+                    Print Card
+                </button>
+
+<a href="member-profile.html" class="profile-button">
+    Manage My Profile
+</a>
+
+<a href="member-change-password.html" class="profile-button">
+    Change Password
+</a>
+
+            </div>
+        </section>
+
+    </main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/member-dashboard.js"></script>
+
+</body>
+</html>

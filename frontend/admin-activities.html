@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Activity Log | JGNM</title>
+    <link rel="stylesheet" href="css/admin-activities.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <div>
+            <h1>Admin Activity Log</h1>
+            <p>Monitor important Super Admin activities.</p>
+        </div>
+
+        <a href="admin-dashboard.html" class="back-button">
+            Back to Dashboard
+        </a>
+    </header>
+
+    <main class="page-container">
+
+        <section class="activity-summary">
+            <h2>Recent Activities</h2>
+            <p id="activityCount">Loading activities...</p>
+        </section>
+
+        <div id="message"></div>
+
+        <div class="activity-filters">
+    <label for="startDate">From:</label>
+    <input type="date" id="startDate">
+
+    <label for="endDate">To:</label>
+    <input type="date" id="endDate">
+
+<label for="actionFilter">Activity Type:</label>
+
+<select id="actionFilter">
+    <option value="">All Activities</option>
+    <option value="account_suspended">Account Suspended</option>
+    <option value="account_reactivated">Account Reactivated</option>
+    <option value="password_changed">Password Changed</option>
+</select>
+
+    <button type="button" id="filterButton">
+        Apply Filter
+    </button>
+
+    <button type="button" id="clearFilterButton">
+        Clear Filter
+    </button>
+</div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Admin</th>
+                        <th>Action</th>
+                        <th>Target</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+
+                <tbody id="activitiesTableBody">
+                    <tr>
+                        <td colspan="5">Loading activities...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <button id="refreshButton" type="button">
+            Refresh Activities
+        </button>
+
+<button id="exportButton" type="button">
+    Export Activities to CSV
+</button>
+
+<div class="pagination-controls">
+    <button id="previousPageButton" type="button">
+        Previous
+    </button>
+
+    <span id="pageInformation">Page 1</span>
+
+    <button id="nextPageButton" type="button">
+        Next
+    </button>
+</div>
+
+    </main>
+
+    <script src="js/admin-activities.js"></script>
+</body>
+</html>

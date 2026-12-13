@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Admin Dashboard | JGNM</title>
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div>
+            <h1>JGNM Administration</h1>
+            <p>Super Admin Dashboard</p>
+        </div>
+
+        <button id="adminLogoutButton">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>Welcome, <span id="adminName">Loading...</span></h2>
+            <p>Manage JGNM membership records and registered groups.</p>
+        </section>
+
+        <section class="statistics-section">
+
+            <div class="stat-card">
+                <h3>Total Individual Members</h3>
+                <p id="totalMembers">Loading...</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Registered Groups</h3>
+                <p id="totalGroups">Loading...</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Members</h3>
+                <p id="activeMembers">Loading...</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Suspended Accounts</h3>
+                <p id="suspendedAccounts">Loading...</p>
+            </div>
+
+<div class="stat-card">
+    <h3>Total Admin Activities</h3>
+    <p id="totalActivities">0</p>
+</div>
+
+        </section>
+
+        <div class="refresh-container">
+    <button id="refreshStatsButton" type="button">
+        Refresh Statistics
+    </button>
+</div>
+
+        <section class="management-section">
+            <h2>Membership Management</h2>
+
+            <div class="management-links">
+                <a href="admin-members.html">Manage Individual Members</a>
+
+                <a href="admin-groups.html">Manage Registered Groups</a>
+            </div>
+        </section>
+
+        <section class="admin-information">
+            <h2>Administrator Information</h2>
+            <p>Email: <span id="adminEmail">Loading...</span></p>
+            <p>Role: <span id="adminRole">Loading...</span></p>
+        </section>
+
+<a href="admin-change-password.html" class="admin-action-link">
+    Change Password
+</a>
+
+<a href="admin-activities.html" class="dashboard-card">
+    <h3>Admin Activity Log</h3>
+    <p>View account suspensions, reactivations and password changes.</p>
+</a>
+
+    </main>
+
+    <script src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

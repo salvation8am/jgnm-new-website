@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Registration | JGNM</title>
+    <link rel="stylesheet" href="css/group-register.css">
+</head>
+
+<body>
+
+    <header class="register-header">
+        <a href="index-new.html" class="back-link">← Back to Homepage</a>
+        <h1>JGNM Group Registration</h1>
+        <p>Register your association, organisation or community group.</p>
+    </header>
+
+    <main class="register-container">
+
+        <div class="form-heading">
+            <h2>Group Registration</h2>
+            <p>Please provide your group's information and coordinator's details.</p>
+        </div>
+
+        <div id="message" class="message" role="status"></div>
+
+        <form id="groupRegisterForm">
+
+            <h3>1. Group Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="groupName">Group Name *</label>
+                    <input type="text" id="groupName" name="groupName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="groupType">Group Type *</label>
+                    <select id="groupType" name="groupType" required>
+                        <option value="">Select group type</option>
+                        <option value="Community Group">Community Group</option>
+                        <option value="Youth Association">Youth Association</option>
+                        <option value="Women Association">Women Association</option>
+                        <option value="Professional Association">Professional Association</option>
+                        <option value="Political Support Group">Political Support Group</option>
+                        <option value="Social Organisation">Social Organisation</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <h3>2. Coordinator Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="coordinatorName">Coordinator's Full Name *</label>
+                    <input type="text" id="coordinatorName" name="coordinatorName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="coordinatorDateOfBirth">Coordinator's Date of Birth *</label>
+                    <input type="date" id="coordinatorDateOfBirth" name="coordinatorDateOfBirth" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="coordinatorPhone">Phone Number *</label>
+                    <input type="tel" id="coordinatorPhone" name="coordinatorPhone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="coordinatorEmail">Email Address *</label>
+                    <input type="email" id="coordinatorEmail" name="coordinatorEmail" required>
+                </div>
+
+                <div class="form-group full-width">
+    <label for="contactAddress">Group Contact Address *</label>
+    <textarea id="contactAddress" name="contactAddress" required></textarea>
+</div>
+
+            </div>
+
+            <div class="form-group">
+    <label for="existingMemberCount">Number of Existing Group Members *</label>
+    <input
+        type="number"
+        id="existingMemberCount"
+        name="existingMemberCount"
+        min="0"
+        value="0"
+        required
+    >
+</div>
+
+            <h3>3. Group Location</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <select id="state" name="state" required>
+                        <option value="Nasarawa State">Nasarawa State</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="lga">Local Government Area *</label>
+                    <select id="lga" name="lga" required>
+                        <option value="">Select LGA</option>
+                        <option value="Akwanga">Akwanga</option>
+                        <option value="Awe">Awe</option>
+                        <option value="Doma">Doma</option>
+                        <option value="Karu">Karu</option>
+                        <option value="Keana">Keana</option>
+                        <option value="Keffi">Keffi</option>
+                        <option value="Kokona">Kokona</option>
+                        <option value="Lafia">Lafia</option>
+                        <option value="Nasarawa">Nasarawa</option>
+                        <option value="Nasarawa Eggon">Nasarawa Eggon</option>
+                        <option value="Obi">Obi</option>
+                        <option value="Toto">Toto</option>
+                        <option value="Wamba">Wamba</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ward">Ward *</label>
+                    <input type="text" id="ward" name="ward" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="pollingUnit">Polling Unit *</label>
+                    <input type="text" id="pollingUnit" name="pollingUnit" required>
+                </div>
+
+            </div>
+
+            <h3>4. Account Security</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" name="password" minlength="8" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password *</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" minlength="8" required>
+                </div>
+
+            </div>
+
+            <div class="form-group terms">
+                <label>
+                    <input type="checkbox" id="agreement" required>
+                    I confirm that I am authorised to register this group and that the information provided is accurate.
+                </label>
+            </div>
+
+            <button type="submit" id="submitButton">
+                Register Group
+            </button>
+
+        </form>
+
+        <p class="login-link">
+            Already registered?
+            <a href="group-login.html">Login to your group account</a>
+        </p>
+
+    </main>
+
+    <script src="js/group-register.js"></script>
+
+</body>
+</html>

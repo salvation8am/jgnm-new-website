@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Admin Login | JGNM</title>
+    <link rel="stylesheet" href="css/admin-login.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <div class="login-header">
+            <h1>JGNM</h1>
+            <h2>Super Admin Login</h2>
+            <p>Membership Management System</p>
+        </div>
+
+        <form id="adminLoginForm">
+
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                autocomplete="username"
+                placeholder="Enter admin email"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                autocomplete="current-password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit" id="loginButton">
+                Login
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+        <p class="footer-text">
+            JAMA'A GA NAKU MOVEMENT
+        </p>
+
+    </main>
+
+    <script src="js/admin-login.js"></script>
+
+</body>
+</html>

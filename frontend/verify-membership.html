@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Verify a JGNM membership ID">
+    <title>Membership Verification | JGNM</title>
+    <link rel="stylesheet" href="css/verify-membership.css">
+</head>
+<body>
+
+    <header class="verification-header">
+        <h1>JGNM</h1>
+        <p>Membership Verification Portal</p>
+    </header>
+
+    <main class="verification-container">
+
+        <div class="verification-card">
+
+            <h2>Verify Membership</h2>
+
+            <p>
+                Enter a JGNM membership ID to check its
+                registration status.
+            </p>
+
+            <form id="verificationForm">
+
+                <label for="membershipId">Membership ID</label>
+
+                <input
+                    type="text"
+                    id="membershipId"
+                    placeholder="JGNM-2027-000001"
+                    required
+                >
+
+                <button type="submit" id="verifyButton">
+                    Verify Membership
+                </button>
+
+            </form>
+
+            <div id="verificationResult" role="status"></div>
+
+        </div>
+
+    </main>
+
+    <script src="js/verify-membership.js"></script>
+
+</body>
+</html>

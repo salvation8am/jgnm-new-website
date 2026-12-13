@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Individual Membership Registration | JGNM</title>
+    <link rel="stylesheet" href="css/member-register.css">
+</head>
+
+<body>
+
+    <header class="register-header">
+        <a href="index-new.html" class="back-link">← Back to Homepage</a>
+        <h1>JGNM Individual Membership</h1>
+        <p>Register and become part of Jama'a Ga Naku Movement.</p>
+    </header>
+
+    <main class="register-container">
+
+        <div class="form-heading">
+            <h2>Individual Registration</h2>
+            <p>Please complete the information below.</p>
+        </div>
+
+        <div id="message" class="message" role="status"></div>
+
+        <form id="memberRegisterForm" enctype="multipart/form-data">
+
+            <h3>1. Personal Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="firstName">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="middleName">Middle Name</label>
+                    <input type="text" id="middleName" name="middleName">
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender *</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateOfBirth">Date of Birth *</label>
+                    <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="nin">NIN (Optional)</label>
+                    <input type="text" id="nin" name="nin">
+                </div>
+
+                <div class="form-group">
+                    <label for="vin">VIN (Optional)</label>
+                    <input type="text" id="vin" name="vin">
+                </div>
+
+            </div>
+
+            <h3>2. Contact Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="alternativePhone">Alternative Phone</label>
+                    <input type="tel" id="alternativePhone" name="alternativePhone">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="residentialAddress">Residential Address *</label>
+                    <textarea id="residentialAddress" name="residentialAddress" required></textarea>
+                </div>
+
+            </div>
+
+            <h3>3. Educational and Professional Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="occupation">Occupation *</label>
+                    <input type="text" id="occupation" name="occupation" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="qualification">Highest Qualification</label>
+                    <select id="qualification" name="qualification">
+                        <option value="">Select qualification</option>
+                        <option value="Primary School">Primary School</option>
+                        <option value="SSCE">SSCE</option>
+                        <option value="NCE">NCE</option>
+                        <option value="OND">OND</option>
+                        <option value="HND">HND</option>
+                        <option value="Bachelor's Degree">Bachelor's Degree</option>
+                        <option value="Postgraduate Diploma">Postgraduate Diploma</option>
+                        <option value="Master's Degree">Master's Degree</option>
+                        <option value="PhD">PhD</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="courseOfStudy">Course of Study</label>
+                    <input type="text" id="courseOfStudy" name="courseOfStudy">
+                </div>
+
+                <div class="form-group">
+                    <label for="membershipCategory">Membership Category *</label>
+                    <select id="membershipCategory" name="membershipCategory" required>
+                        <option value="">Select category</option>
+                        <option value="Agent">Agent</option>
+                        <option value="Call Center Volunteer">Call Center Volunteer</option>
+                        <option value="Content Creator">Content Creator</option>
+                        <option value="Data Entry Agent">Data Entry Agent</option>
+                        <option value="Door to Door">Door to Door</option>
+                        <option value="Face Aid Team">Face Aid Team</option>
+                        <option value="Logistic Welfare">Logistic Welfare</option>
+                        <option value="Media Personnel">Media Personnel</option>
+                        <option value="Media and Publicity">Media and Publicity</option>
+                        <option value="Mobilizer">Mobilizer</option>
+                        <option value="Photographer">Photographer</option>
+                        <option value="Usher for Rally">Usher for Rally</option>
+                    </select>
+                </div>
+
+            </div>
+                  
+<h3>4. Location Information</h3>
+
+<div class="form-grid">
+
+    <div class="form-group">
+        <label for="state">State *</label>
+        <select id="state" name="state" required>
+            <option value="Nasarawa State">Nasarawa State</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="lga">Local Government Area *</label>
+        <select id="lga" name="lga" required>
+            <option value="">Select LGA</option>
+            <option value="Akwanga">Akwanga</option>
+            <option value="Awe">Awe</option>
+            <option value="Doma">Doma</option>
+            <option value="Karu">Karu</option>
+            <option value="Keana">Keana</option>
+            <option value="Keffi">Keffi</option>
+            <option value="Kokona">Kokona</option>
+            <option value="Lafia">Lafia</option>
+            <option value="Nasarawa">Nasarawa</option>
+            <option value="Nasarawa Eggon">Nasarawa Eggon</option>
+            <option value="Obi">Obi</option>
+            <option value="Toto">Toto</option>
+            <option value="Wamba">Wamba</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="ward">Ward *</label>
+        <input
+            type="text"
+            id="ward"
+            name="ward"
+            placeholder="Enter your ward"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="pollingUnit">Polling Unit *</label>
+        <input
+            type="text"
+            id="pollingUnit"
+            name="pollingUnit"
+            placeholder="Enter your polling unit"
+            required
+        >
+    </div>
+
+</div>
+
+            <h3>5. Passport Photograph</h3>
+
+            <div class="form-group">
+                <label for="photograph">Upload Passport Photograph *</label>
+                <input
+                    type="file"
+                    id="photograph"
+                    name="photograph"
+                    accept="image/*"
+                    required
+                >
+                <small>Please upload a clear passport photograph.</small>
+            </div>
+
+            <h3>6. Account Security</h3>
+
+            
+<div class="form-grid">
+
+    <div class="form-group">
+        <label for="password">Password *</label>
+
+        <div class="password-wrapper">
+            <input
+                type="password"
+                id="password"
+                name="password"
+                minlength="8"
+                required
+            >
+
+            <button type="button"
+                    class="toggle-password"
+                    onclick="togglePassword('password', this)">
+                Show
+            </button>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="confirmPassword">Confirm Password *</label>
+
+        <div class="password-wrapper">
+            <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                minlength="8"
+                required
+            >
+
+            <button type="button"
+                    class="toggle-password"
+                    onclick="togglePassword('confirmPassword', this)">
+                Show
+            </button>
+        </div>
+    </div>
+
+</div>
+
+
+            <div class="form-group terms">
+                <label>
+                    <input type="checkbox" id="agreement" required>
+                    I confirm that the information provided is accurate and that I am at least 18 years old.
+                </label>
+            </div>
+
+            <button type="submit" id="submitButton">
+                Submit Registration
+            </button>
+
+        </form>
+
+        <p class="login-link">
+            Already registered?
+            <a href="member-login.html">Login to your account</a>
+        </p>
+
+    </main>
+
+    <script src="js/member-register.js"></script>
+
+</body>
+</html>

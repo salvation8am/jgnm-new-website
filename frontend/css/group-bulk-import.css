@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #333;
+}
+
+.page-header {
+    background: #073b80;
+    color: white;
+    padding: 20px;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.page-header h1 {
+    font-size: 26px;
+}
+
+.page-header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.page-header a:hover {
+    color: #ffb347;
+}
+
+.import-container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.import-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.import-card h2 {
+    color: #073b80;
+    margin-bottom: 12px;
+}
+
+.description {
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.instructions {
+    background: #f4f7fc;
+    border-left: 5px solid #f28c28;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 6px;
+}
+
+.instructions h3 {
+    color: #073b80;
+    margin-bottom: 12px;
+}
+
+.instructions p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.instructions strong {
+    display: inline-block;
+    background: #073b80;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.instructions table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 15px;
+    background: white;
+}
+
+.instructions th,
+.instructions td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.instructions th {
+    background: #073b80;
+    color: white;
+}
+
+.instructions ul {
+    padding-left: 22px;
+    line-height: 1.9;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #073b80;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: white;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #f28c28;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #d97617;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#importMessage {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.results-section {
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+    padding-top: 25px;
+}
+
+.results-section h3 {
+    color: #073b80;
+    margin-bottom: 18px;
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.result-item {
+    background: #f4f7fc;
+    border-radius: 7px;
+    padding: 18px;
+}
+
+.result-item span {
+    display: block;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.result-item strong {
+    font-size: 25px;
+    color: #073b80;
+}
+
+.results-section h4 {
+    margin: 20px 0 10px;
+    color: #b02a37;
+}
+
+.results-section ul {
+    padding-left: 22px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.members-link {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: #073b80;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.members-link:hover {
+    background: #052b60;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .import-container {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    .import-card {
+        padding: 20px;
+    }
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    .result-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.template-download-button {
+    display: inline-block;
+    margin: 10px 0 18px;
+    padding: 12px 20px;
+    background: #f28c28;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.template-download-button:hover {
+    background: #d97617;
+}

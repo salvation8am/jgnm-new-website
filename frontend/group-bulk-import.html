@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="JGNM Group Bulk Member Import">
+
+    <title>Bulk Member Import | JGNM</title>
+
+    <link rel="stylesheet" href="css/group-bulk-import.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <div class="header-content">
+            <h1>JGNM</h1>
+            <a href="group-dashboard.html">Back to Dashboard</a>
+        </div>
+    </header>
+
+    <main class="import-container">
+
+        <section class="import-card">
+
+            <h2>Bulk Member Import</h2>
+
+            <p class="description">
+                Upload a CSV or Excel spreadsheet containing
+                existing JGNM individual membership IDs.
+            </p>
+
+            <div class="instructions">
+                <h3>Spreadsheet Instructions</h3>
+
+                <p>Your spreadsheet must have a column named:</p>
+
+                <strong>Membership ID</strong>
+
+                <p>Example:</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Membership ID</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>JGNM-2027-000001</td>
+                        </tr>
+
+                        <tr>
+                            <td>JGNM-2027-000002</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <ul>
+                    <li>Accepted formats: CSV and XLSX.</li>
+                    <li>Maximum file size: 2 MB.</li>
+                    <li>Maximum records: 500 per upload.</li>
+                    <li>Only existing active individual members can be added.</li>
+                    <li>Duplicate members will be skipped.</li>
+                    <li>Do not include passwords or sensitive personal information.</li>
+                </ul>
+            </div>
+
+            <form id="bulkImportForm">
+
+                <div class="form-group">
+                    <label for="spreadsheetFile">
+                        Select Spreadsheet
+                    </label>
+
+                    <a href="assets/jgnm-members-template.csv" download class="template-download-button">
+    Download Sample CSV Template
+</a>
+
+                    <input
+                        type="file"
+                        id="spreadsheetFile"
+                        name="file"
+                        accept=".csv,.xlsx"
+                        required
+                    >
+                </div>
+
+                <button
+                    type="submit"
+                    id="importButton"
+                >
+                    Upload and Import Members
+                </button>
+
+                <p id="importMessage" aria-live="polite"></p>
+
+            </form>
+
+            <section id="importResults" class="results-section" hidden>
+
+                <h3>Import Results</h3>
+
+                <div class="result-grid">
+
+                    <div class="result-item">
+                        <span>Total Records</span>
+                        <strong id="totalRows">0</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Members Added</span>
+                        <strong id="addedCount">0</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Already in Group</span>
+                        <strong id="skippedCount">0</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Invalid IDs</span>
+                        <strong id="invalidCount">0</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Duplicate Rows</span>
+                        <strong id="duplicateCount">0</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Failed Records</span>
+                        <strong id="failedCount">0</strong>
+                    </div>
+
+                </div>
+
+                <div id="invalidIdsSection" hidden>
+                    <h4>Invalid Membership IDs</h4>
+                    <ul id="invalidIdsList"></ul>
+                </div>
+
+                <div id="failedIdsSection" hidden>
+                    <h4>Failed Membership IDs</h4>
+                    <ul id="failedIdsList"></ul>
+                </div>
+
+                <a href="group-members.html" class="members-link">
+                    View Group Members
+                </a>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <script src="js/group-bulk-import.js"></script>
+
+</body>
+</html>
