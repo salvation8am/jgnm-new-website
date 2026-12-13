@@ -130,7 +130,7 @@ img {
     min-height: 620px;
     background:
         linear-gradient(90deg, rgba(3, 39, 20, 0.88), rgba(3, 39, 20, 0.48)),
-        url("../assets/images/movement-activity-2.jpeg") center/cover no-repeat;
+        url("../assets/images/gallery-1.jpeg") center/cover no-repeat;
     position: relative;
     display: flex;
     align-items: center;
