@@ -59,15 +59,10 @@ const startServer = async () => {
         app.listen(PORT, () => {
             console.log(`JGNM API running on port ${PORT}`);
         });
-   
-} catch (error) {
-    console.error("MongoDB connection failed:");
-    console.error(error);
-    console.error("Please check your MONGO_URI and MongoDB Atlas Network Access settings.");
-
-    process.exit(1);
-}
-
+    } catch (error) {
+        console.error("MongoDB connection failed:", error.message);
+        process.exit(1);
+    }
 };
 
 startServer();
