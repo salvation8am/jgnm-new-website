@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = "https://jgnm-new-website.onrender.com";
 
 const form = document.getElementById("adminLoginForm");
 const message = document.getElementById("message");

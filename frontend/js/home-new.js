@@ -53,7 +53,7 @@ if (contactForm) {
         status.textContent = "Sending your message...";
 
         try {
-            const response = await fetch("http://localhost:5000/api/contact/send", {
+            const response = await fetch("https://jgnm-new-website.onrender.com/api/contact/send", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
